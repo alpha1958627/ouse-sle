@@ -232,9 +232,9 @@ def relative_error(measured: float, target: float) -> float:
 
 
 def configure_plotting():
-    skill_scripts = Path.home() / ".codex" / "skills" / "matplotlib-academic-figures" / "scripts"
-    sys.path.insert(0, str(skill_scripts))
-    from academic_style import apply_academic_style
+    script_dir = Path(__file__).resolve().parent
+    sys.path.insert(0, str(script_dir))
+    from academic_style_20260909 import apply_academic_style
 
     apply_academic_style()
     import matplotlib.pyplot as plt

@@ -35,7 +35,7 @@ OU-SE 的目标协方差为 `exp(-r^2/sigma^2)` 和 `exp(-|dt|/tau)`；时间更
 ## 目录
 
 - `solver/`：Basilisk C 求解器及日期说明。
-- `scripts/`：SIPF 构建、smoke 分析、pilot6 统计与绘图代码及日期说明。
+- `scripts/`：SIPF 构建、smoke 分析、pilot6 统计与绘图代码、论文绘图样式模块及日期说明。
 - `slurm/`：smoke、三模式 pilot6、OU 额外 24 realization 提交脚本及日期说明。
 - `docs/`：二维移植和 pilot6 的原始结果记录。
 - `results/pilot6/`：`t<=1.0` 共同有效窗口的汇总 CSV、Markdown 和四张 600 dpi PNG。
@@ -74,7 +74,7 @@ python scripts/20260909_sipf_ouse2d_pilot6_analyze.py /path/to/pilot6-results \
   --film-end 1000 --out /path/to/pilot6-results/analysis_t1000
 ```
 
-合并 OU realization 07--30 时增加 `--ou-extra-root /path/to/ou24-results`。pilot6 绘图脚本原样保留了本次运行使用的外部 `academic_style.py` 导入：`~/.codex/skills/matplotlib-academic-figures/scripts`。该 helper 不在源工作区，故未复制；重绘需要该 helper、Matplotlib、NumPy、LaTeX、`dvipng` 和 `dvips`。已生成的四张图已随仓库提供。
+合并 OU realization 07--30 时增加 `--ou-extra-root /path/to/ou24-results`。pilot6 绘图脚本直接导入仓库内的 `scripts/academic_style_20260909.py`；重绘需要 Matplotlib、NumPy、LaTeX、`dvipng` 和 `dvips`。已生成的四张图也随仓库提供。
 
 ## 已验收与未验收边界
 

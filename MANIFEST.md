@@ -15,6 +15,8 @@
 - `scripts/20260909_sipf_ouse2d_strict_analyze.md`
 - `scripts/20260909_sipf_ouse2d_pilot6_analyze.py`
 - `scripts/20260909_sipf_ouse2d_pilot6_analyze.md`
+- `scripts/academic_style_20260909.py`
+- `scripts/20260909_academic_style.md`
 
 ## Slurm
 
