@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.mplconfig/
+.tmp/
+logs/
+slurm-*.out
+slurm-*.err
+run.stdout
+run.stderr
+thinfilm_ouse2d_strict
+build.sha256
+*.bin
+hfield*
+**/dat/
