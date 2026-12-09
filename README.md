@@ -187,6 +187,16 @@ python scripts/20260909_sipf_ouse2d_pilot6_analyze.py <root> \
     --film-end 1000 --out … [--ou-extra-root …]
 ```
 
+## 结果图（pilot6）
+
+![OU-SE temporal ACF](results/pilot6/figures/pilot6_fig4_temporal_acf.png)
+
+![OU-SE spatial ACF](results/pilot6/figures/pilot6_fig4_spatial_acf.png)
+
+![OU-SE noise PSD](results/pilot6/figures/pilot6_fig5_noise_psd.png)
+
+![Three-mode film-height PSD](results/pilot6/figures/pilot6_fig5_surface_psd.png)
+
 ## 相关仓库
 
 | 仓库 | 关系 |
